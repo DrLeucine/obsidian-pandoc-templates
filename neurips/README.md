@@ -1,12 +1,16 @@
-# Dissertation Template
+# NeurIPS 2026 Template
 
 ## Preview
 
 <a href="example/neurips.pdf"> <img src="example/neurips.png"></a>
 
+This is the LaTeX version. See also the [Typst version](example/neurips-typst.pdf).
+
 ## Description
 
-Neurips template modified from the 2023 Neurips Template. 
+NeurIPS conference papers. One column.
+
+Files to copy for LaTeX: `neurips.tex`, `neurips_2026.sty`. The [main README](../README.md#how-to-use) has the install steps.
 
 ## Sample YAML Setup
 
@@ -33,15 +37,22 @@ reference-section-title: References
 ---
 ```
 
-`reference-section-title` is the title right above the bibliography. Every author needs to be defined within `authors` as such:
+## Options
 
-```
-  - name: Name LastName
-    affiliation: Affiliation
-    institution: Institution
-    email: coauthor@example.com
-    address: Address
-```
+| Property | Effect |
+| --- | --- |
+| `submission: true` | Anonymous version for review |
+| `final: true` | Camera-ready version |
 
+## Notes
 
+- Without an option, the paper is a preprint. The footer of the first page then reads "Preprint."
 
+## Typst
+
+- File to copy: `neurips.typ`. The properties and options are the same as for LaTeX.
+- The layout follows the LaTeX version, but it is not an official file. Check that the publisher accepts a PDF that was not made with LaTeX.
+
+## Source
+
+`neurips_2026.sty` is the official file from [neurips.cc](https://neurips.cc), unmodified. See [LICENSE](LICENSE).
