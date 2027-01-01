@@ -9,6 +9,9 @@
 $if(babel-lang)$
 \PassOptionsToPackage{$babel-lang$,shorthands=off,main=$babel-lang$}{babel} % the class loads babel
 $endif$
+% The class needs 1.5 s for five patches with regexpatch. xpatch makes the same patches at once.
+\RequirePackage{xpatch}
+\expandafter\def\csname ver@regexpatch.sty\endcsname{}
 \documentclass[9pt$if(submission)$,lineno$endif$$for(classoption)$,$classoption$$endfor$]{elife}
 \expandafter\def\csname ver@amssymb.sty\endcsname{} % the class loads stix, which has these symbols
 
