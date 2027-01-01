@@ -3,6 +3,7 @@ title: Your Awesome Academic Title
 abstract: Lorem markdownum corpus. Date vastarumque artis a incepto Quodsi,
   pressit diversaque tersit excita. Ponti posset quo atro. Ama ungues quo via
   quaerenti culmine haesit moenibus iugum, pluribus flumina ingens.
+keywords: [first keyword, second keyword]
 authors:
   - name: Leonardo V. Castorina
     affiliation: School of Informatics
@@ -71,3 +72,15 @@ Tulit et unda medios, iuvenes parem. Manifesta aspicit, quibus montibus et ante
 est: ipso [iustae](http://ad-sive.org/ferro.html) et ut choreas Talibus,
 numerum. Cursus cuspidis dotalia remolliat **delubra in** nec tecta firmas
 trabs [@castorina2023].
+
+## Tulit et unda medios
+
+| Metric   | Baseline | Ours |
+| -------- | -------: | ---: |
+| Accuracy |     0.91 | 0.93 |
+| Recall   |     0.88 | 0.90 |
+| F1 score |     0.89 | 0.92 |
+
+: Iuvenes parem, manifesta aspicit.
+
+$$ \mathcal{L}(\theta) = \frac{1}{N} \sum_{i=1}^{N} \left( y_i - f_\theta(x_i) \right)^2 $$

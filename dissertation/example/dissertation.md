@@ -8,12 +8,12 @@ acknowledgements: I would like to thank my dog Data.
 declaration: I declare that this thesis was composed by myself, that the work
   contained herein is my own except where explicitly stated otherwise in the
   text, and that this work has not been submitted for any other degree
-  pr  professional qualification except as specified.
+  or professional qualification except as specified.
 text1: Doctor of Philosophy
 text2: School of Informatics
 text3: University of Edinburgh
 text4: 2023
-titlepage-logo: /Users/Leo/Documents/logo.pdf
+titlepage-logo: logo.pdf
 link-citations: true
 reference-section-title: References
 ---
