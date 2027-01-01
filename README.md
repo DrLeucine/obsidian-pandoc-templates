@@ -1,55 +1,116 @@
-# Obsidian Pandoc Templates
+<h1 align="center">Obsidian Pandoc Templates</h1>
 
-<div align="center">
-  <img src="img/intro.png"><br>
-</div>
+<p align="center">
+  <b>Write one note in Obsidian. Export it as a paper for 14 venues.</b>
+</p>
 
-A repository for templates. Geared for Pandoc and Obsidian. 
+<p align="center">
+  <a href="#templates">Templates</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#obsidian">Obsidian</a> ·
+  <a href="#contributing">Contributing</a>
+</p>
 
-Older versions of the Dissertation and NeurIPS templates are natively included in the following Obsidian plugins:
+<p align="center">
+  <img src="img/hero.gif" alt="One Markdown note, shown as a paper in each of the 14 templates">
+</p>
 
-- [Obsidian Enhancing Export](https://github.com/mokeyish/obsidian-enhancing-export/)
+- **Your notes stay Markdown.** Citations, equations, figures, tables and footnotes go into the paper.
+- **Change the venue with one word.** All templates read the same properties for title, authors and abstract.
+- **LaTeX or Typst.** Every template has both versions. Typst is one small program and exports faster. The conferences and journals give out LaTeX files, so use LaTeX if they ask for it.
 
 ## Templates
 
-Each README shows a preview, the YAML setup and the options.
+Click a template for its options and an example. All pictures come from the same note, [`demo/lorenz.md`](demo/lorenz.md).
 
-| Template | Layout | LaTeX files | Typst file |
-| --- | --- | --- | --- |
-| [Dissertation](dissertation/README.md) | One column | `dissertation.tex` | `dissertation.typ` |
-| [NeurIPS 2026](neurips/README.md) | One column | `neurips.tex`, `neurips_2026.sty` | `neurips.typ` |
-| [ICML 2027](icml/README.md) | Two columns | `icml.tex`, `icml2027.sty`, `icml2027.bst` | `icml.typ` |
-| [ICLR 2027](iclr/README.md) | One column | `iclr.tex`, `iclr2027_conference.sty`, `iclr2027_conference.bst` | `iclr.typ` |
-| [IEEE](ieee/README.md) | Two columns | `ieee.tex` | `ieee.typ` |
-| [ACM](acm/README.md) | Two columns | `acm.tex` | `acm.typ` |
-| [Springer LNCS](lncs/README.md) | One column | `lncs.tex` | `lncs.typ` |
-| [Elsevier](elsevier/README.md) | One or two columns | `elsevier.tex` | `elsevier.typ` |
-| [Oxford University Press](oup/README.md) | Two columns | `oup.tex` | `oup.typ` |
-| [bioRxiv](biorxiv/README.md) | Two columns | `biorxiv.tex`, `rxiv_maker_style.cls`, `rxiv_maker_style.bst` | `biorxiv.typ` |
-| [eLife](elife/README.md) | One column | `elife.tex`, `elife.cls`, `vancouver-elife.bst` | `elife.typ` |
-| [PLOS](plos/README.md) | One column | `plos.tex`, `plos2025.bst` | `plos.typ` |
-| [American Chemical Society](acs/README.md) | One or two columns | `acs.tex` | `acs.typ` |
-| [APA 7th edition](apa/README.md) | One or two columns | `apa.tex` | `apa.typ` |
+### Conferences
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="neurips/README.md"><img src="img/neurips.png" width="240" alt="A page made with the NeurIPS 2026 template"></a><br>
+      <b><a href="neurips/README.md">NeurIPS 2026</a></b><br>One column
+    </td>
+    <td align="center" width="33%">
+      <a href="icml/README.md"><img src="img/icml.png" width="240" alt="A page made with the ICML 2027 template"></a><br>
+      <b><a href="icml/README.md">ICML 2027</a></b><br>Two columns
+    </td>
+    <td align="center" width="33%">
+      <a href="iclr/README.md"><img src="img/iclr.png" width="240" alt="A page made with the ICLR 2027 template"></a><br>
+      <b><a href="iclr/README.md">ICLR 2027</a></b><br>One column
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="ieee/README.md"><img src="img/ieee.png" width="240" alt="A page made with the IEEE template"></a><br>
+      <b><a href="ieee/README.md">IEEE</a></b><br>Two columns
+    </td>
+    <td align="center" width="33%">
+      <a href="acm/README.md"><img src="img/acm.png" width="240" alt="A page made with the ACM template"></a><br>
+      <b><a href="acm/README.md">ACM</a></b><br>Two columns
+    </td>
+    <td align="center" width="33%">
+      <a href="lncs/README.md"><img src="img/lncs.png" width="240" alt="A page made with the Springer LNCS template"></a><br>
+      <b><a href="lncs/README.md">Springer LNCS</a></b><br>One column
+    </td>
+  </tr>
+</table>
+
+### Journals
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="elsevier/README.md"><img src="img/elsevier.png" width="240" alt="A page made with the Elsevier template"></a><br>
+      <b><a href="elsevier/README.md">Elsevier</a></b><br>One or two columns
+    </td>
+    <td align="center" width="33%">
+      <a href="oup/README.md"><img src="img/oup.png" width="240" alt="A page made with the Oxford University Press template"></a><br>
+      <b><a href="oup/README.md">Oxford University Press</a></b><br>Two columns
+    </td>
+    <td align="center" width="33%">
+      <a href="elife/README.md"><img src="img/elife.png" width="240" alt="A page made with the eLife template"></a><br>
+      <b><a href="elife/README.md">eLife</a></b><br>One column
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="plos/README.md"><img src="img/plos.png" width="240" alt="A page made with the PLOS template"></a><br>
+      <b><a href="plos/README.md">PLOS</a></b><br>One column
+    </td>
+    <td align="center" width="33%">
+      <a href="acs/README.md"><img src="img/acs.png" width="240" alt="A page made with the American Chemical Society template"></a><br>
+      <b><a href="acs/README.md">American Chemical Society</a></b><br>One or two columns
+    </td>
+    <td align="center" width="33%">
+      <a href="apa/README.md"><img src="img/apa.png" width="240" alt="A page made with the APA 7th edition template"></a><br>
+      <b><a href="apa/README.md">APA 7th edition</a></b><br>One or two columns
+    </td>
+  </tr>
+</table>
+
+### Preprints and theses
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="biorxiv/README.md"><img src="img/biorxiv.png" width="240" alt="A page made with the bioRxiv template"></a><br>
+      <b><a href="biorxiv/README.md">bioRxiv</a></b><br>Two columns
+    </td>
+    <td align="center" width="33%">
+      <a href="dissertation/README.md"><img src="img/dissertation.png" width="240" alt="A page made with the Dissertation template"></a><br>
+      <b><a href="dissertation/README.md">Dissertation</a></b><br>One column
+    </td>
+  </tr>
+</table>
 
 All templates are tested with pandoc 3.7.0.2, TeX Live 2026 and Typst 0.15.1.
 
-Each template has a LaTeX version and a Typst version, with the same properties. Typst is one small program and exports faster. The conferences and journals give out LaTeX files, so use LaTeX if they ask for it.
+## Quick start
 
-## Why Templates? 
+You need [pandoc](https://pandoc.org/installing.html), and [Typst](https://github.com/typst/typst#installation) or LaTeX.
 
-I wanted an easy way to produce graphically-pleasing academic documents from my Obsidian notes.
-
-Obsidian (+pandoc) is easy to use, can handle LaTeX-style citations, figure references, and export to `.tex`, `.pdf`, `.bib` and so on.  
-
-## How to use?
-
-### Complete Set Up
-
-A step-by-step guide is available here: [Obsidian Tutorial for Academic Writing](https://betterhumans.pub/obsidian-tutorial-for-academic-writing-87b038060522)
-
-It will guide you through syncing Zotero and Obsidian, setting up Pandoc, and referencing figures and citations. 
-
-### Install
+### 1. Install the templates
 
 You do this once. The templates then work in the terminal and in Obsidian.
 
@@ -68,30 +129,54 @@ For Typst, install [Typst](https://github.com/typst/typst#installation). Only th
 
 If `pandoc --version` shows another user data directory, use the `templates` folder in that directory.
 
-### Terminal
+### 2. Describe your paper
 
-With LaTeX:
+Put this at the top of your note:
 
+```yaml
+---
+title: The Butterfly in Three Equations
+abstract: Three short equations are enough for weather that nobody can predict.
+authors:
+  - name: Your Name
+    affiliation: Department of Mathematics
+    institution: Your University
+    email: you@example.com
+bibliography: library.bib
+---
 ```
-pandoc note.md --template=icml.tex --citeproc --bibliography=library.bib --number-sections -o note.pdf
-```
+
+### 3. Export
 
 With Typst:
 
-```
-pandoc note.md --template=icml.typ --pdf-engine=typst --citeproc --bibliography=library.bib --number-sections -o note.pdf
+```bash
+pandoc note.md --template=icml.typ --pdf-engine=typst --citeproc --number-sections -o note.pdf
 ```
 
-Two limits of pandoc 3.7 with Typst:
+With LaTeX:
+
+```bash
+pandoc note.md --template=icml.tex --citeproc --number-sections -o note.pdf
+```
+
+For another venue, change `icml` to the name of its folder, for example `neurips` or `ieee`.
+
+<details>
+<summary>Two limits of pandoc 3.7 with Typst</summary>
 
 - It does not use `--resource-path` for images. If your images are in another folder, also add `--extract-media=media`.
 - It writes some math symbols with names that Typst 0.14 removed. The templates add the common ones back, such as `\cap`, `\otimes` and `\langle`. Some rare ones still stop the export, such as `\circledcirc`.
 
-### Obsidian Enhancing Export
+</details>
+
+## Obsidian
+
+With the plugin [Obsidian Enhancing Export](https://github.com/mokeyish/obsidian-enhancing-export/), you export from Obsidian without the terminal.
 
 If the export dialog has the option `Made with`, the plugin includes these templates in both formats. Choose the format `PDF` and then a template.
 
-Older versions only include older LaTeX templates. To use a template from this repository there:
+Older versions only include older versions of the Dissertation and NeurIPS templates. To use a template from this repository there:
 
 1. In the plugin settings, add a new export that uses the PDF template.
 2. Set `Latex Template` to `None`.
@@ -99,7 +184,7 @@ Older versions only include older LaTeX templates. To use a template from this r
 
 For citations, also add `--citeproc --bibliography="/path/to/your/library.bib"`.
 
-If you need more guidance, look into Section 4 of the [Obsidian Tutorial for Academic Writing](https://betterhumans.pub/obsidian-tutorial-for-academic-writing-87b038060522) . 
+For a complete setup with Zotero, citations and figure references, follow the [Obsidian Tutorial for Academic Writing](https://betterhumans.pub/obsidian-tutorial-for-academic-writing-87b038060522).
 
 ## Credits
 
@@ -146,4 +231,4 @@ You may include additional files such as image (sparingly) and `.bib` files.
 
 ### Can I use this repository for my plugin? 
 
-Yes, please open a pull request so we can keep track of the plugins and add you to the list above.
+Yes, please open a pull request so we can keep track of the plugins and add you to this page.
