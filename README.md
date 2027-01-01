@@ -89,9 +89,9 @@ Two limits of pandoc 3.7 with Typst:
 
 ### Obsidian Enhancing Export
 
-These steps are for LaTeX. The plugin has no PDF export with Typst yet.
+If the export dialog has the option `Made with`, the plugin includes these templates in both formats. Choose the format `PDF` and then a template.
 
-The `Latex Template` menu of the plugin only lists the older versions that it includes. To use a template from this repository:
+Older versions only include older LaTeX templates. To use a template from this repository there:
 
 1. In the plugin settings, add a new export that uses the PDF template.
 2. Set `Latex Template` to `None`.
