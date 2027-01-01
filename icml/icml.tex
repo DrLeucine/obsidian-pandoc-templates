@@ -13,7 +13,7 @@ $for(header-includes)$
 $header-includes$
 $endfor$
 \usepackage{hyperref}
-\usepackage[$if(final)$accepted$elseif(submission)$$else$preprint$endif$]{icml2027}
+\usepackage[$if(submission)$$elseif(final)$accepted$else$preprint$endif$]{icml2027}
 
 %% ---- pandoc support (identical in every paper template) ----------------------
 \usepackage{iftex}

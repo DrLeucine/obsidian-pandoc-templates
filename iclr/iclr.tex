@@ -707,9 +707,7 @@ $for(author)$
 $endfor$
 $endif$
 }
-$if(final)$
-\iclrfinalcopy
-$elseif(submission)$
+$if(submission)$
 $else$
 \iclrfinalcopy
 $endif$
@@ -719,7 +717,7 @@ $endif$
 \maketitle
 \pandocauthornotes
 % The style sets these too early for TeX Live 2026, which then leaves them out.
-\lhead{$if(final)$Published as a conference paper at ICLR 2027$elseif(submission)$Under review as a conference paper at ICLR 2027$else$Preprint$endif$}
+\lhead{$if(submission)$Under review as a conference paper at ICLR 2027$elseif(final)$Published as a conference paper at ICLR 2027$else$Preprint$endif$}
 
 $if(abstract)$
 \begin{abstract}
