@@ -101,6 +101,17 @@ For citations, also add `--citeproc --bibliography="/path/to/your/library.bib"`.
 
 If you need more guidance, look into Section 4 of the [Obsidian Tutorial for Academic Writing](https://betterhumans.pub/obsidian-tutorial-for-academic-writing-87b038060522) . 
 
+## Credits
+
+The Typst templates are separate files written for pandoc, not copies of Typst packages. Some layout values, such as margins and font sizes, come from these packages:
+
+- [bloated-neurips](https://typst.app/universe/package/bloated-neurips), [lucky-icml](https://typst.app/universe/package/lucky-icml) and [clear-iclr](https://typst.app/universe/package/clear-iclr) by Daniel Bershatsky (MIT)
+- [charged-ieee](https://typst.app/universe/package/charged-ieee) by Typst (MIT-0)
+- [fine-lncs](https://typst.app/universe/package/fine-lncs) by Johannes Zottele (MIT)
+- [preprintx](https://typst.app/universe/package/preprintx) by Jonathan Skaza (MIT)
+
+All templates use parts of the default templates of [pandoc](https://github.com/jgm/pandoc-templates) by John MacFarlane. The dissertation follows [Eisvogel](https://github.com/Wandmalfarbe/pandoc-latex-template) by Pascal Wagler.
+
 ## Contributing
 
 Do you have a Pandoc Template? Open a pull request! 

@@ -44,7 +44,7 @@ reference-section-title: References
 
 | Property | Effect |
 | --- | --- |
-| `journal: Name` | Journal name for the footer of the first page |
+| `journal: Name` | Journal name for the footer of the first page. Only the Typst version prints it: Elsevier removed this line from its LaTeX class |
 | `twocolumn: true` | Two-column layout. The default is one column |
 | `submission: true` | Anonymous version with line numbers for review |
 | `corresponding: true` | Set on an author, to name them as the contact |

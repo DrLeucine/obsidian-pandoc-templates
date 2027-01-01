@@ -52,6 +52,7 @@ If you remove `acknowledgements` or `declaration`, the export leaves out that pa
 | Property | Effect |
 | --- | --- |
 | `authors` | List of authors, as in the paper templates. You can use it in place of `author` |
+| `numbersections: true` | Numbered sections |
 | `book: true` | Book layout with chapters. Export with `--top-level-division=chapter` |
 | `toc-title: Text` | Title of the table of contents |
 | `lof: true`, `lot: true` | List of figures, list of tables |
