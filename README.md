@@ -8,7 +8,8 @@
   <a href="#templates">Templates</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#obsidian">Obsidian</a> ·
-  <a href="#contributing">Contributing</a>
+  <a href="#contributing">Contributing</a> ·
+  <a href="https://buymeacoffee.com/drleucine">Buy me a coffee</a>
 </p>
 
 <p align="center">
